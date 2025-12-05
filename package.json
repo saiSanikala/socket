@@ -1,0 +1,30 @@
+{
+  "name": "websocket-server",
+  "version": "1.0.0",
+  "description": "A simple Node.js WebSocket server that routes messages between clients based on a shared id parameter.",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "websocket",
+    "ws",
+    "node",
+    "server",
+    "routing",
+    "messaging"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "ws": "^8.17.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
